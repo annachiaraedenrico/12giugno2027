@@ -433,6 +433,17 @@
 }
 
 
+.album-subtitle {
+    margin: 8px 0 0;
+    font-family:
+        "Caveat",
+        cursive;
+    font-size: 1.07rem;
+    color: var(--muted);
+    text-align: center;
+}
+
+
 /* =======================================================
    PULSANTE ALBUM
 ======================================================= */
