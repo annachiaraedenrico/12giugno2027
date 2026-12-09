@@ -1566,6 +1566,7 @@ html.envelope-closed #scrollIndicator { pointer-events: none; }
 /* TESTI SECONDARI: stesso colore dei nomi nella sezione contatti */
 .ceremony-time,
 .access-code-label,
+.album-subtitle,
 #sogno .section-text {
     color: var(--text);
     font-size: 1.52rem;
