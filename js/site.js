@@ -19,6 +19,18 @@ const copyIban =
 const ibanCode =
     document.getElementById("ibanCode");
 
+const copyBic =
+    document.getElementById("copyBic");
+
+const bicCode =
+    document.getElementById("bicCode");
+
+const copyAccountHolders =
+    document.getElementById("copyAccountHolders");
+
+const accountHolders =
+    document.getElementById("accountHolders");
+
 let scrollFramePending = false;
 let scrollIndicatorEnabled = false;
 
@@ -227,6 +239,18 @@ if (
             );
         }
     );
+}
+
+if (copyBic && bicCode) {
+    copyBic.addEventListener("click", () => {
+        copyText(bicCode.textContent.trim(), copyBic, "Copiato!");
+    });
+}
+
+if (copyAccountHolders && accountHolders) {
+    copyAccountHolders.addEventListener("click", () => {
+        copyText(accountHolders.textContent.trim(), copyAccountHolders, "Copiato!");
+    });
 }
 
 (() => {
